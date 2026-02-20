@@ -1,0 +1,14 @@
+server:
+  port: 8080
+
+app:
+  jwt:
+    issuer: "demo-app"
+    # 本番は環境変数で。最低32byte相当以上のランダム推奨
+    secret: "CHANGE_ME_TO_A_LONG_RANDOM_SECRET_AT_LEAST_32_CHARS"
+    accessTokenMinutes: 10
+    refreshTokenDays: 14
+
+  cookie:
+    # ローカルHTTP開発なら false。本番HTTPSなら true にする
+    secure: false
